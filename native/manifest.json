@@ -1,274 +1,274 @@
 {
-  "nativeVersion": "0.3.0-stashflow.1",
+  "nativeVersion": "0.3.1",
   "artifacts": {
     "android-arm-decode-dav1d": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/android-arm-decode-dav1d-libavif_native.so.gz",
-      "archiveSha256": "fb22dda7cf19842321a496b0080c220e79b89358fc9b7b4b5aa6857b4444d8b7",
-      "librarySha256": "6f793ef8dfbd0fa1effc8d1e13aa952b3887968170191615290349fffbfcf536",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/android-arm-decode-dav1d-libavif_native.so.gz",
+      "archiveSha256": "1b2aad5b335adaeaae63db985d79853fc64b47827906d0e64b82112e465432ab",
+      "librarySha256": "9f59cd0c6988ffc36db6771e6792f6a0c0aa173f174fa601d1bc415d549ce540",
       "fileName": "libavif_native.so"
     },
     "android-arm-encode-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/android-arm-encode-aom-libavif_native.so.gz",
-      "archiveSha256": "8f113da0a85ef64ddb2650be07a6f49192ba9e2e7b5a892382d97ce33bfe931e",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/android-arm-encode-aom-libavif_native.so.gz",
+      "archiveSha256": "4de9cec220a7f759e21c3f0a39b24ab4f135e469f74486bedaa6b03aa868e024",
       "librarySha256": "8c2662ddbd3e1a1000d28ec5b8bb6d117435c314d870fd90a164193473c0f482",
       "fileName": "libavif_native.so"
     },
     "android-arm-full-aom-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/android-arm-full-aom-aom-libavif_native.so.gz",
-      "archiveSha256": "547d5f201dcd7a0aa45b8780f4ede497602140990b3fd323106e89e9a8200aaa",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/android-arm-full-aom-aom-libavif_native.so.gz",
+      "archiveSha256": "0e0f56fb3aebff5b1d596c2e20b90455a5804927ef9dee7b1565dde66e101b6b",
       "librarySha256": "be753f26808666d389fae16a0d33c556358e155e809fd096473c7afb2c182c15",
       "fileName": "libavif_native.so"
     },
     "android-arm-full-dav1d-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/android-arm-full-dav1d-aom-libavif_native.so.gz",
-      "archiveSha256": "672d8149309d35ba870813c617d8f91fb7bda8e1bc3c0c4f9e81124e603b97aa",
-      "librarySha256": "5514543b003725c372444265883f6087e7759562eb5ab4e11d2a780a8df5bfef",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/android-arm-full-dav1d-aom-libavif_native.so.gz",
+      "archiveSha256": "3836f5abad4348104c1e09ab69ba6f94588695f87ae6f47cd26ab39051accb2e",
+      "librarySha256": "564655306dcfd1e4c8b1e57d39b4d5a680b28fc54e8c816352bb8c74374db6d4",
       "fileName": "libavif_native.so"
     },
     "android-arm64-decode-dav1d": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/android-arm64-decode-dav1d-libavif_native.so.gz",
-      "archiveSha256": "3c9cb0c3a7db69c6295d467aaff387463337bbbb6e8af4dce4e123ea01a3b344",
-      "librarySha256": "d1c159d27de27ef4e17147fe49e4567c5fcc2d9fd5e69116b0ec4782b028c276",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/android-arm64-decode-dav1d-libavif_native.so.gz",
+      "archiveSha256": "cb730d32f9a00a2240ef60430f0ec4c90fc264c982524a153e65ae7bb211f096",
+      "librarySha256": "99e9985382a79f8efb4680d54f82b891c0e7767f3ecdf2885d4e383e3f86216d",
       "fileName": "libavif_native.so"
     },
     "android-arm64-encode-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/android-arm64-encode-aom-libavif_native.so.gz",
-      "archiveSha256": "3de2aab243f355fdac80fdae6b409a7e9182347d1f951b7d8f0c607294be9fe9",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/android-arm64-encode-aom-libavif_native.so.gz",
+      "archiveSha256": "267a4d20fdbb42ca6977a9e47d26f6df02698fe7cc1fad7a9ca7ff8173df2aec",
       "librarySha256": "d594fba56d6e72e3a045845915742a9be0c1fb3d58e22a6ca70c7aadeccd0500",
       "fileName": "libavif_native.so"
     },
     "android-arm64-full-aom-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/android-arm64-full-aom-aom-libavif_native.so.gz",
-      "archiveSha256": "e7869df7ac572f0a9f28dfed644f4418c6dc61c7c3b01700b4994b8c3ec1f3d4",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/android-arm64-full-aom-aom-libavif_native.so.gz",
+      "archiveSha256": "df5e261295d70f4fdf9f9875aab93d3b0fe0528a3af2ae1c75c4b89cd86871d5",
       "librarySha256": "92a1362338c7852953618d42d2fd2691c2cbcd3960e9b645d05ff1817a465002",
       "fileName": "libavif_native.so"
     },
     "android-arm64-full-dav1d-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/android-arm64-full-dav1d-aom-libavif_native.so.gz",
-      "archiveSha256": "81f37cf0a4a0dc09da37bc0c00231b65e618ddf7db03038412d1ced85fd5f630",
-      "librarySha256": "f7a3f3a2fa9b954f9060c4d9b072019a8ccb7e88c5f307b6dce9ab33d3a8b770",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/android-arm64-full-dav1d-aom-libavif_native.so.gz",
+      "archiveSha256": "493ebfedc95e8366efdf2e23d36ce44ccc3b41d96a4a0035bbbf4bf20c20f1c9",
+      "librarySha256": "b589eff279dd09bc225b6a0bdd307f73b14460a1310452f7d677cb7248ed157c",
       "fileName": "libavif_native.so"
     },
     "android-x64-decode-dav1d": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/android-x64-decode-dav1d-libavif_native.so.gz",
-      "archiveSha256": "a60acfae8a62710400fdbe4324cfa1a08a4f837b6d677b144fc811c32ca42697",
-      "librarySha256": "29c006ad59050f27efe7733712afea9e88f7734cc33fe66931a7002cdec349c9",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/android-x64-decode-dav1d-libavif_native.so.gz",
+      "archiveSha256": "d61982c5be12a52518334dbe79819ab6630ef7a879a555507deebc90b65fa753",
+      "librarySha256": "03d6046d9bb61ddc43945804c98eff274213606cfc85339ac626a88ded722f95",
       "fileName": "libavif_native.so"
     },
     "android-x64-encode-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/android-x64-encode-aom-libavif_native.so.gz",
-      "archiveSha256": "93c9d0da085f762540fcc457ff2f7db4c620f40dad12026c3d312ccfe4d252fb",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/android-x64-encode-aom-libavif_native.so.gz",
+      "archiveSha256": "3058a6c100551f1e6f967a50bfe71b6a97018ff8cda4837aab87288bdd571986",
       "librarySha256": "2544e580438c96670bb34e8fbb3704ac69bd6301fb00bfcb49e6d3d19474438c",
       "fileName": "libavif_native.so"
     },
     "android-x64-full-aom-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/android-x64-full-aom-aom-libavif_native.so.gz",
-      "archiveSha256": "5844ef47b84a643551e7ec993e1e7e222c267566fb42122d24a2e8eea149edc4",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/android-x64-full-aom-aom-libavif_native.so.gz",
+      "archiveSha256": "4bf252b17217693b0c01200529d12ae88e9e586b8aca850ed412ddcb5d68c343",
       "librarySha256": "3d905643e25089beb1f813b13721a68b3ee9fbbcf47161db72f21021f30e1763",
       "fileName": "libavif_native.so"
     },
     "android-x64-full-dav1d-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/android-x64-full-dav1d-aom-libavif_native.so.gz",
-      "archiveSha256": "cac7d1fa769dec6a78f069340f1dc35bca518aa2010cb7f10cc0a6889472ed45",
-      "librarySha256": "27769d990e1236c911ac65461f78f7efe7b3615d9d7221ec67e87d88d68b9c2c",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/android-x64-full-dav1d-aom-libavif_native.so.gz",
+      "archiveSha256": "8dfbb212a8a5d55ec91188e801df6374ded9bffe6731aa71ee0e185a7c3dac49",
+      "librarySha256": "42a9dab033f6db7ee254788f6a7b9c79935b34853063c9059e1339ccfd872412",
       "fileName": "libavif_native.so"
     },
     "ios-device-arm64-decode-dav1d": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/ios-device-arm64-decode-dav1d-libavif_native.dylib.gz",
-      "archiveSha256": "c23010e9df1e6fe812d921ff2de7fd043f4994a7f4ea5096c5b6ae211321efe1",
-      "librarySha256": "9c29392591bc933583fb8b5d33ba5cb946d01a5419ec3f4a2d9c76b24332a7b1",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/ios-device-arm64-decode-dav1d-libavif_native.dylib.gz",
+      "archiveSha256": "97f27446857246fcb7a47b91142a16ad5bb0f1de683ec2074114245a26c2ef3d",
+      "librarySha256": "fe1558855699f742d2be85ee574d3c3c8a0cfbd91d01d8f0088c0a68862c3010",
       "fileName": "libavif_native.dylib"
     },
     "ios-device-arm64-encode-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/ios-device-arm64-encode-aom-libavif_native.dylib.gz",
-      "archiveSha256": "c93555588d985122ac471021571c94289cc0cdf00378c015ca7616fb3044f5bb",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/ios-device-arm64-encode-aom-libavif_native.dylib.gz",
+      "archiveSha256": "728c3e719bd42297dd0befcb4ffd336046dc549c21ea32c04956d804397d914f",
       "librarySha256": "1a5725a0a082c47bd957705e16edb72d690b2c24f0fa4ead083ceefb0953de22",
       "fileName": "libavif_native.dylib"
     },
     "ios-device-arm64-full-aom-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/ios-device-arm64-full-aom-aom-libavif_native.dylib.gz",
-      "archiveSha256": "a225757647bc156f797b38d0e370cec2840a71cde1aa22b4ba9eb3574845a22d",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/ios-device-arm64-full-aom-aom-libavif_native.dylib.gz",
+      "archiveSha256": "3e57d74f6dd0ae07686495ba16bb953ebd9164e12066ee76fa2db12ece197957",
       "librarySha256": "b5d8cd60b961e0b052501a3977021b567c8706551c6e35f25e27622b75794beb",
       "fileName": "libavif_native.dylib"
     },
     "ios-device-arm64-full-dav1d-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/ios-device-arm64-full-dav1d-aom-libavif_native.dylib.gz",
-      "archiveSha256": "c8adcadc5a215242b3c551405935c9400f8602705950c5ac8e1fd0b636d07040",
-      "librarySha256": "35784ea59dd279acef8faaf10f75d78356b078b7e46265f8d51e4dad4bf2e244",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/ios-device-arm64-full-dav1d-aom-libavif_native.dylib.gz",
+      "archiveSha256": "f1d7f4222a2a880f8931c110d42b4ead4eeca41f07abb223f37b447b6f1a3019",
+      "librarySha256": "3dc1b0c3c352aa8d5b5f6482da116f880a13e1942b4eceaf2ebbf548eb185c5f",
       "fileName": "libavif_native.dylib"
     },
     "ios-simulator-arm64-decode-dav1d": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/ios-simulator-arm64-decode-dav1d-libavif_native.dylib.gz",
-      "archiveSha256": "26598b606b3dfe6f5909c2c7678ee3720c460e45cc0cd3d1396833ce555dde4a",
-      "librarySha256": "9f2893394b967b29e0be8aec38bb753ae72ddc7f85a4f155479522cf496c79d8",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/ios-simulator-arm64-decode-dav1d-libavif_native.dylib.gz",
+      "archiveSha256": "577ee0e42692d457d33922b3d5446072454fc4bfd867a6e899149e500666ddab",
+      "librarySha256": "2aa79a3078a77286fd00fe9a3d34e401487f249071be67c2b2f260545367a5f9",
       "fileName": "libavif_native.dylib"
     },
     "ios-simulator-arm64-encode-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/ios-simulator-arm64-encode-aom-libavif_native.dylib.gz",
-      "archiveSha256": "f7ab41da1176181b084d360e2b93eb78bbdc7ac4876b4b31f22f7bad1e444958",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/ios-simulator-arm64-encode-aom-libavif_native.dylib.gz",
+      "archiveSha256": "029cd095a135a60149b0d342e60346d6b7cc67f8a42e1940e1e4acec3d3a89a2",
       "librarySha256": "d55630df982c195efa634507a0bee648a2716a70c482c72fa34f522d414e9ea1",
       "fileName": "libavif_native.dylib"
     },
     "ios-simulator-arm64-full-aom-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/ios-simulator-arm64-full-aom-aom-libavif_native.dylib.gz",
-      "archiveSha256": "3f71bf19305783d8a73e3d19ff0f6e71eb091267efdbdeaede7c6e321db307c2",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/ios-simulator-arm64-full-aom-aom-libavif_native.dylib.gz",
+      "archiveSha256": "34931611d0a3f623ad236e9fe9c78a83c2dfefb728756b055e90a350cc9848ee",
       "librarySha256": "264c00e4fd76bc45401dbcb83dabb1bd2640d4af0c971e67a0f755decd696ed9",
       "fileName": "libavif_native.dylib"
     },
     "ios-simulator-arm64-full-dav1d-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/ios-simulator-arm64-full-dav1d-aom-libavif_native.dylib.gz",
-      "archiveSha256": "28c733003e8c838a1bf41a174173fb625daf479e9499f4992878bebeb18c17c0",
-      "librarySha256": "b366dbcb2b6023eff1468d1e126bdf9ba63b8bbdb6e3464b7c19691b2bc4b16d",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/ios-simulator-arm64-full-dav1d-aom-libavif_native.dylib.gz",
+      "archiveSha256": "952004df111787f350bea1d951dffb7c271ac6d6da8a29e5fa157ae18681257a",
+      "librarySha256": "cec2269078d3bbc9a35be4292d4b631e29b21ba2c3af6b937c95d698f17f1562",
       "fileName": "libavif_native.dylib"
     },
     "ios-simulator-x64-decode-dav1d": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/ios-simulator-x64-decode-dav1d-libavif_native.dylib.gz",
-      "archiveSha256": "de489f7751065291739ff5a3bc1c51abfe9251539776086970c8507ed0f04f9a",
-      "librarySha256": "5c28e9c3c1a0f8dd6b29b8784708b5c9a615fe8d233f4a4cc040d444fbd939f6",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/ios-simulator-x64-decode-dav1d-libavif_native.dylib.gz",
+      "archiveSha256": "6818d2c2ad692ede6d992ec849a8a50f324a94e1dfb0d63c3e1b694a001cf485",
+      "librarySha256": "ab76612d0094ea97ccdf0b7aa6aad44d9b9b47b904bf6d53bf3e3359e4a37563",
       "fileName": "libavif_native.dylib"
     },
     "ios-simulator-x64-encode-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/ios-simulator-x64-encode-aom-libavif_native.dylib.gz",
-      "archiveSha256": "4c2bdb6faa1e2e105f27aaa16448f54048e1a197890152e039e949028221540c",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/ios-simulator-x64-encode-aom-libavif_native.dylib.gz",
+      "archiveSha256": "5be14f37ba93d5c2ceff307f117ace6d0514e0ccc71399ffaf6461dff562ca5e",
       "librarySha256": "c268e43718265e2962142ed7afb72c3c2da3ac3f240c230e3323d4203e908f05",
       "fileName": "libavif_native.dylib"
     },
     "ios-simulator-x64-full-aom-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/ios-simulator-x64-full-aom-aom-libavif_native.dylib.gz",
-      "archiveSha256": "90567b9ac743a08bba4fffdb372c10f221414bf2a1efd577716949b089c33c41",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/ios-simulator-x64-full-aom-aom-libavif_native.dylib.gz",
+      "archiveSha256": "99bd1531960b9d8f1eabcc073765aafd232e9a6d5d0ff6fd3f0b7efd28fe3515",
       "librarySha256": "0f2270115d91ad8aa034fd456fb3d1705aa9217bb4db1fc2eaff94d61bb54acc",
       "fileName": "libavif_native.dylib"
     },
     "ios-simulator-x64-full-dav1d-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/ios-simulator-x64-full-dav1d-aom-libavif_native.dylib.gz",
-      "archiveSha256": "bbc3f0122dde591a75d142939854cacbf2c2da1edfb36d0aad91d9d2b8eaaa97",
-      "librarySha256": "fe96f2e427b60ea90c02604a6b65a88e94caf8960a15ae2c4071576c74e3ce00",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/ios-simulator-x64-full-dav1d-aom-libavif_native.dylib.gz",
+      "archiveSha256": "7122786736f1ee5a0393a9e273885bc454ebb838fe7a266d1127db326592e5d6",
+      "librarySha256": "20e57ef752540ca81c1b55e0077595e58d680d31050c9d00487f0dca0090ce8e",
       "fileName": "libavif_native.dylib"
     },
     "linux-arm64-decode-dav1d": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/linux-arm64-decode-dav1d-libavif_native.so.gz",
-      "archiveSha256": "3ecc41353ea08f8f5cf9cec68abf3363542cf425d877c571934c0d037f12c52b",
-      "librarySha256": "8ec3434a02cf786a684c09564f35267d5d7816686a19806e5cf4650b856de275",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/linux-arm64-decode-dav1d-libavif_native.so.gz",
+      "archiveSha256": "4a7dc6661c19d947c854c37506ef4f53fa187fe503c25712bbb57d5532380255",
+      "librarySha256": "7242f4e41674dfd3827bb1ebf9f5f95e529bd5f333eebd287fd12080d5e56818",
       "fileName": "libavif_native.so"
     },
     "linux-arm64-encode-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/linux-arm64-encode-aom-libavif_native.so.gz",
-      "archiveSha256": "2323d1cfbefc87fbb830272be363c4f34ac724d5c9bf8c6930e2f628409e50fc",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/linux-arm64-encode-aom-libavif_native.so.gz",
+      "archiveSha256": "3b9adccc465a42a020fc803d5bee943a0bdcc172850f0f7fa30d42ec813350ea",
       "librarySha256": "1be2785f98f0c622b06ef74033d4afc2968bc17d4dbf61076c8e3b45f349e62d",
       "fileName": "libavif_native.so"
     },
     "linux-arm64-full-aom-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/linux-arm64-full-aom-aom-libavif_native.so.gz",
-      "archiveSha256": "ea16e20824c740c8dc0a5c47b7a1ed72896cfe446a42650a7fabd0ccee69fed4",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/linux-arm64-full-aom-aom-libavif_native.so.gz",
+      "archiveSha256": "2c90267fac867f67b68a0314a6dfa62b274feb0ffc2a153e05cea0ecc98e8510",
       "librarySha256": "3d5c9265ad17e9d72ac8b6660bef32fdb448dff4478ad336e673a3e04b5b7c80",
       "fileName": "libavif_native.so"
     },
     "linux-arm64-full-dav1d-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/linux-arm64-full-dav1d-aom-libavif_native.so.gz",
-      "archiveSha256": "51edefe45b1e5492588f08f810505b1ee29c91fa76df440cb288c6e055297097",
-      "librarySha256": "2e77bf39e05fdc4c33f916809e95f1eb81939b20c5c8f59bcf64a6d77a6a6f4f",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/linux-arm64-full-dav1d-aom-libavif_native.so.gz",
+      "archiveSha256": "44d63f8634e9facdd8dcf1bb11c7ef258105a45c99fe07ab206d2fe691a3e6c4",
+      "librarySha256": "d4f299c9206fec011856ba78700dab8acd171a3b4366af10550b124ef3ca49c8",
       "fileName": "libavif_native.so"
     },
     "linux-x64-decode-dav1d": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/linux-x64-decode-dav1d-libavif_native.so.gz",
-      "archiveSha256": "266db1743695f728ede48f26db450c7ab3599c539be7fa2826a5353a2bd7fa71",
-      "librarySha256": "754a3d94ebd78fe3fd29293fdc48e7651381bc0e5d1ffeefec869b1f9352e184",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/linux-x64-decode-dav1d-libavif_native.so.gz",
+      "archiveSha256": "b01a894954d09e496a654e4c3782259b4e19156795a06c92230811ef5f5752b0",
+      "librarySha256": "17bd1d56afd7092dfc5af613b086ba4cde709ae03fb81ccb0c78cfa6ad4a405d",
       "fileName": "libavif_native.so"
     },
     "linux-x64-encode-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/linux-x64-encode-aom-libavif_native.so.gz",
-      "archiveSha256": "0e0bbce7473029f591c406bc48598d99548e968ea25a51b491e39c7bc28280d4",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/linux-x64-encode-aom-libavif_native.so.gz",
+      "archiveSha256": "f07874f36dcd8470103b890330144046ad70b46c77976a1f2e47c608da40d7a0",
       "librarySha256": "e6e9be742985ee426160d4eba86e65cefa2ab34c4cff02460fb62102a3453258",
       "fileName": "libavif_native.so"
     },
     "linux-x64-full-aom-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/linux-x64-full-aom-aom-libavif_native.so.gz",
-      "archiveSha256": "e401a3c0e751da4604b188c7893d7e7d4d64fe104e9393484617e4e0ee8b5d5e",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/linux-x64-full-aom-aom-libavif_native.so.gz",
+      "archiveSha256": "125f62f2709f4fb3ba0d23ab9a6340d9888f3026afed61d91f1c6c3c1daae224",
       "librarySha256": "a88fce697c1510a168739df79dcd9114cba5a6c2872c69fe81397f0f0309cb98",
       "fileName": "libavif_native.so"
     },
     "linux-x64-full-dav1d-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/linux-x64-full-dav1d-aom-libavif_native.so.gz",
-      "archiveSha256": "1d202cf9e279d616c720e4ad3173262ce51bcd828a997be0dfa1cd7857b888cb",
-      "librarySha256": "5680d50a80c3dba364c2041f5088795e12cd40195774dd9d0b88ab4cb743a26a",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/linux-x64-full-dav1d-aom-libavif_native.so.gz",
+      "archiveSha256": "ad461dcc5dfd6da383ac29bffb93330d37bcab477479a15e7e43ed994a9a837a",
+      "librarySha256": "f8af4c6dbe6a064850b6fcd91ab9717603d58d2dcda1f23be29f5b89e303bc93",
       "fileName": "libavif_native.so"
     },
     "macos-arm64-decode-dav1d": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/macos-arm64-decode-dav1d-libavif_native.dylib.gz",
-      "archiveSha256": "e37abdf70738d5c8734ceab446eb86637d4572ab3ab3da15948ca602010797b8",
-      "librarySha256": "abd7c84ffc2bd4dbaf6c8daa50ed7a702002ec59601e3ad3391e658f04a12c66",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/macos-arm64-decode-dav1d-libavif_native.dylib.gz",
+      "archiveSha256": "7f66337d35fb229598c9e16bb696f2bc18105bad5878d4f1f1d887c159951e5c",
+      "librarySha256": "809b7efeb81c8219633e624ba837665a9590c8415718a70d3fe8052553236a75",
       "fileName": "libavif_native.dylib"
     },
     "macos-arm64-encode-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/macos-arm64-encode-aom-libavif_native.dylib.gz",
-      "archiveSha256": "ae2a3156d4919e9c9b30201e5ec21ba4f3b9a24b18de5116ff184418e1a4fb5e",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/macos-arm64-encode-aom-libavif_native.dylib.gz",
+      "archiveSha256": "c516b1f0a0125da67160985365f5872fddf727508d5e344d3f1d8b242fd32fc2",
       "librarySha256": "e69ae6ebb80b64802825c707f74dcd9397b680cd75c44c482ba4185ce56bea64",
       "fileName": "libavif_native.dylib"
     },
     "macos-arm64-full-aom-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/macos-arm64-full-aom-aom-libavif_native.dylib.gz",
-      "archiveSha256": "754efa327d18357f10f9d8482afe0178e45b589a25ed3cb0d2094240d7a39c7b",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/macos-arm64-full-aom-aom-libavif_native.dylib.gz",
+      "archiveSha256": "156952dad21befac22bd634b5c534f066ddc7619d6fc5f5af5bd85ce096bf89b",
       "librarySha256": "490631ba3b88d6601005c9c1f7e2add08cc8c98b17a2d73b9801c61326ac423f",
       "fileName": "libavif_native.dylib"
     },
     "macos-arm64-full-dav1d-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/macos-arm64-full-dav1d-aom-libavif_native.dylib.gz",
-      "archiveSha256": "50bcc347317a795e7eeda970d10ef540ecb44361ea32c9e14046368bb2960657",
-      "librarySha256": "ea3c3804c0fcf39650dea6b45c2c11fb9097222bc13be4e148ba32533396cadb",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/macos-arm64-full-dav1d-aom-libavif_native.dylib.gz",
+      "archiveSha256": "16d9b305206716900c82e8c09d083a757015ab2b37a6f5b4d1088024bcd35b67",
+      "librarySha256": "3bcfad711bf5cf9ed471fbec8be874271ab9a1798e5dd7186678f4bf2afdec64",
       "fileName": "libavif_native.dylib"
     },
     "macos-x64-decode-dav1d": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/macos-x64-decode-dav1d-libavif_native.dylib.gz",
-      "archiveSha256": "cf9d7d464c5998c4a83f77a7a40b6d7121463c228ceef7fcb489ea69ba24ce25",
-      "librarySha256": "b1feb0a1ff8815426b8f600aad849f5cdc62de4049d9af1851c87c46edbb5db7",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/macos-x64-decode-dav1d-libavif_native.dylib.gz",
+      "archiveSha256": "d3cb9cfb0bd764df8ef2b4c39fd153f77dc855f2a8d937867774ca9d9a628903",
+      "librarySha256": "d19dafcfdf29ae650021c32bc388a67246b2952571f7e093c09161ce44495d1d",
       "fileName": "libavif_native.dylib"
     },
     "macos-x64-encode-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/macos-x64-encode-aom-libavif_native.dylib.gz",
-      "archiveSha256": "4be85fd4402ffd0bded782981881a1b1c437db32126e80109fb661d62a182638",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/macos-x64-encode-aom-libavif_native.dylib.gz",
+      "archiveSha256": "3da603518a14bcf3678430fbc84a8a4277e378ac8003773fc769b373d81c44e2",
       "librarySha256": "f4a5ded5ea761a940d1882ec1044135b39ac320222bc601776ca251926ef9927",
       "fileName": "libavif_native.dylib"
     },
     "macos-x64-full-aom-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/macos-x64-full-aom-aom-libavif_native.dylib.gz",
-      "archiveSha256": "3c0f2be5cbc6fa13ec7dcdcda4ee3239bf81ff467cbf608e79eee49ea95e831c",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/macos-x64-full-aom-aom-libavif_native.dylib.gz",
+      "archiveSha256": "7e97ac12b3448fc5fae43df8a4d6329c43d2764e4f1405887b1648d0d87abedf",
       "librarySha256": "fac76c248b666faabcaecd5012ba7deeba5fbd66007a5f4f24efb7f514a07469",
       "fileName": "libavif_native.dylib"
     },
     "macos-x64-full-dav1d-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/macos-x64-full-dav1d-aom-libavif_native.dylib.gz",
-      "archiveSha256": "674a703dfb10578054831620b62a3bd770191b4a67ad75cc0cc485acfc37a825",
-      "librarySha256": "8f284cc2844b7cceb8aac6b186990c4a9ee21dd942fb15e3888c226f218aa576",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/macos-x64-full-dav1d-aom-libavif_native.dylib.gz",
+      "archiveSha256": "b0da9c64e7aaba5e10b11b0099d761d398fb73741d0d07a437fe45cb5578c426",
+      "librarySha256": "45e9a4f08481b8789a7978dcf22587693719b5c14b3263b53f75934207f03c7b",
       "fileName": "libavif_native.dylib"
     },
     "windows-arm64-decode-dav1d": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/windows-arm64-decode-dav1d-avif_native.dll.gz",
-      "archiveSha256": "cb93adbe32deea83ee6fd356a2d4132e9b84fc7daa0eb84127b6b11cf5ee3f5f",
-      "librarySha256": "99f72d68648069c51183edad64cec44e8e3ac9c58a6acac1401abe358d164112",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/windows-arm64-decode-dav1d-avif_native.dll.gz",
+      "archiveSha256": "42805d0f3c9bc5e5bb48f8f9dbf5ea5c3d155610ca39a19972dd0f09d675f02f",
+      "librarySha256": "5d414d85a7da535a5a4dc0f8717644e1ef00de09c4f7222a4a0a3b100b48b517",
       "fileName": "avif_native.dll"
     },
     "windows-x64-decode-dav1d": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/windows-x64-decode-dav1d-avif_native.dll.gz",
-      "archiveSha256": "fc01af7d848a78c03874ee5903645b0c2bca45b29623438988523eeacc2dd089",
-      "librarySha256": "2786c2bd38151559fc892f52e6d8b72906ad4fe85ea9aaffd4b86a72dc369beb",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/windows-x64-decode-dav1d-avif_native.dll.gz",
+      "archiveSha256": "a20a9a64d82fff3bbabf460cf5965d036bf1a48d6b54aa36637a3363e2d5a7f8",
+      "librarySha256": "f762bb5b534859313e814446f965311bc8e219a0f8d1f7a740a89d139a3b5e81",
       "fileName": "avif_native.dll"
     },
     "windows-x64-encode-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/windows-x64-encode-aom-avif_native.dll.gz",
-      "archiveSha256": "b32c1031f6294ad0c80c796a7d00ab595ee107890826bd91782ee03f076ce5c0",
-      "librarySha256": "f8ec542d57c94f9942fdc48839f9910c48e3d9cb62b7ebaa0ea18d05b4db51b7",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/windows-x64-encode-aom-avif_native.dll.gz",
+      "archiveSha256": "84d11283f8950e3f3ec1ac19395cf9614d574b6c280c145dc21541e224a818c1",
+      "librarySha256": "47b1fff83297841fb1cc9a918a71ad3ff69b74596eb4f453de655c0e9e9dc700",
       "fileName": "avif_native.dll"
     },
     "windows-x64-full-aom-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/windows-x64-full-aom-aom-avif_native.dll.gz",
-      "archiveSha256": "9e45c65ea3c04609a8faa8e28ff5f1c604778030bd7d62d43c7db3129fbf9b97",
-      "librarySha256": "4ee02768d959016641ba7b74108696052efc56775e1ef6fe0c38e8fbf7ae83ce",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/windows-x64-full-aom-aom-avif_native.dll.gz",
+      "archiveSha256": "b579cd7cc5f0e559031a2c96d8a957983a1d2967a0b43414a16f6e8fafd8b1eb",
+      "librarySha256": "4af57c88d06da889872c116d41332818ebe751d2cfac58e9976b92d67032bcbf",
       "fileName": "avif_native.dll"
     },
     "windows-x64-full-dav1d-aom": {
-      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.0-stashflow.1/windows-x64-full-dav1d-aom-avif_native.dll.gz",
-      "archiveSha256": "580325b81f38fcdf7815ac109011ff9aa76069c4c4924d48562f21966ed8948b",
-      "librarySha256": "cb4603e63b304c5b959cf3df4e738caacc2917c81465d8b2a7ad354a88dc2c92",
+      "url": "https://github.com/Alchemist-Aloha/avif_native/releases/download/native-v0.3.1/windows-x64-full-dav1d-aom-avif_native.dll.gz",
+      "archiveSha256": "fae020ea0c7cb29e4d6b80aad2c18e58624873bdfdfa6128789066a93d15b0ac",
+      "librarySha256": "36a8dd7919d55d0afc4d1db50f50aad7379d24643f0e59f9e918cef88f45ad40",
       "fileName": "avif_native.dll"
     }
   }

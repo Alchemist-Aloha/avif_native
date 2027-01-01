@@ -1,6 +1,6 @@
 import 'dart:io';
 
-import 'package:avif_native/avif_native.dart';
+import 'package:avif_native_fork/avif_native_fork.dart';
 import 'package:test/test.dart';
 
 void main() {

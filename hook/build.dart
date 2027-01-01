@@ -34,7 +34,7 @@ Future<void> main(List<String> args) async {
     final artifact = artifacts[key] as Map<String, Object?>?;
     if (artifact == null) {
       throw UnsupportedError(
-        'No avif_native artifact for $key. Supported profiles are '
+        'No avif_native_fork artifact for $key. Supported profiles are '
         'decode-dav1d, encode-aom, full-aom-aom, and full-dav1d-aom.',
       );
     }
@@ -61,7 +61,7 @@ String _define(HookInput input, String name, String fallback) {
   if (value == null) return fallback;
   if (value is String) return value;
   throw FormatException(
-    'hooks.user_defines.avif_native.$name must be a string',
+    'hooks.user_defines.avif_native_fork.$name must be a string',
   );
 }
 
@@ -75,7 +75,7 @@ String _profile({
     'encode' => 'encode-$encoder',
     'full' || 'auto' => 'full-$decoder-$encoder',
     _ => throw FormatException(
-      'avif_native features must be decode, encode, full, or auto',
+      'avif_native_fork features must be decode, encode, full, or auto',
     ),
   };
   const supported = {
@@ -86,7 +86,7 @@ String _profile({
   };
   if (!supported.contains(profile)) {
     throw UnsupportedError(
-      'avif_native profile $profile is not available in this release',
+      'avif_native_fork profile $profile is not available in this release',
     );
   }
   return profile;
@@ -129,7 +129,7 @@ Future<Uri> _resolveArtifact({
   final fileName = artifact['fileName'];
   final libraryHash = artifact['librarySha256'];
   if (fileName is! String || libraryHash is! String) {
-    throw const FormatException('Invalid avif_native manifest artifact');
+    throw const FormatException('Invalid avif_native_fork manifest artifact');
   }
 
   final localPath = artifact['path'];
@@ -143,15 +143,15 @@ Future<Uri> _resolveArtifact({
   final url = artifact['url'];
   final archiveHash = artifact['archiveSha256'];
   if (url is! String || archiveHash is! String) {
-    throw const FormatException('Invalid avif_native download artifact');
+    throw const FormatException('Invalid avif_native_fork download artifact');
   }
 
   final artifactUri = Uri.parse(url);
   if (artifactUri.scheme != 'https') {
-    throw const FormatException('avif_native artifact URL must use HTTPS');
+    throw const FormatException('avif_native_fork artifact URL must use HTTPS');
   }
   final cacheDirectory = Directory.fromUri(
-    input.outputDirectoryShared.resolve('avif_native/'),
+    input.outputDirectoryShared.resolve('avif_native_fork/'),
   )..createSync(recursive: true);
   final archive = File('${cacheDirectory.path}/$archiveHash.gz');
   if (!await _matches(archive, archiveHash)) {
@@ -166,7 +166,7 @@ Future<Uri> _resolveArtifact({
   final actualHash = sha256.convert(bytes).toString();
   if (actualHash != libraryHash) {
     throw StateError(
-      'avif_native library checksum mismatch: expected $libraryHash, '
+      'avif_native_fork library checksum mismatch: expected $libraryHash, '
       'got $actualHash',
     );
   }
@@ -183,7 +183,7 @@ Future<void> _download(Uri url, File destination) async {
     final response = await request.close().timeout(const Duration(seconds: 30));
     if (response.statusCode != HttpStatus.ok) {
       throw HttpException(
-        'Failed to download avif_native: HTTP ${response.statusCode}',
+        'Failed to download avif_native_fork: HTTP ${response.statusCode}',
         uri: url,
       );
     }
@@ -210,6 +210,6 @@ Future<bool> _matches(File file, String expected) async =>
 
 Future<void> _verify(File file, String expected, String label) async {
   if (!await _matches(file, expected)) {
-    throw StateError('avif_native $label checksum mismatch: ${file.path}');
+    throw StateError('avif_native_fork $label checksum mismatch: ${file.path}');
   }
 }

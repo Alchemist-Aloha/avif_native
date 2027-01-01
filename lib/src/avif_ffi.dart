@@ -206,7 +206,7 @@ class AvifDecoder {
   factory AvifDecoder(Uint8List bytes, {bool premultiplyAlpha = false}) {
     if (!avifNativeCapabilities.canDecode) {
       throw UnsupportedError(
-        'AVIF decoding is not included in this build. Configure avif_native '
+        'AVIF decoding is not included in this build. Configure avif_native_fork '
         'features as decode or full.',
       );
     }
@@ -377,7 +377,7 @@ Uint8List encodeAvifFrames({
 }) {
   if (!avifNativeCapabilities.canEncode) {
     throw UnsupportedError(
-      'AVIF encoding is not included in this build. Configure avif_native '
+      'AVIF encoding is not included in this build. Configure avif_native_fork '
       'features as encode or full.',
     );
   }

@@ -2,7 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 import 'dart:typed_data';
 
-import 'package:avif_native/avif_native.dart';
+import 'package:avif_native_fork/avif_native_fork.dart';
 
 void main(List<String> args) {
   final input = args.isNotEmpty ? args[0] : 'test/fixtures/test_static.avif';

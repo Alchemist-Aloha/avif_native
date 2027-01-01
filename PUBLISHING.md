@@ -1,10 +1,10 @@
 # Publishing
 
-The first release was published manually. Later releases use GitHub OIDC.
+Published on pub.dev as `avif_native_fork`. The first release is published manually with `dart pub publish`. Later releases use GitHub OIDC.
 
 One-time pub.dev package admin setting:
 
-- Repository: `Zhangw1998/avif_native`
+- Repository: `Alchemist-Aloha/avif_native`
 - Tag pattern: `v{{version}}`
 
 For a Dart-only release, update `version` in `pubspec.yaml` and `CHANGELOG.md`, commit to `main`, wait for CI, then push the matching tag:

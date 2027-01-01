@@ -1,8 +1,8 @@
-name: avif_native
-description: Pure Dart AVIF encoder and decoder using native assets and libavif.
-version: 0.3.0
-repository: https://github.com/Zhangw1998/avif_native
-issue_tracker: https://github.com/Zhangw1998/avif_native/issues
+name: avif_native_fork
+description: AVIF decoder and encoder for Dart using libavif native assets. Fork of avif_native with newer codecs and Windows ARM64.
+version: 0.3.1
+repository: https://github.com/Alchemist-Aloha/avif_native
+issue_tracker: https://github.com/Alchemist-Aloha/avif_native/issues
 
 environment:
   sdk: ^3.10.0

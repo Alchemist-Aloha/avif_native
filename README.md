@@ -1,8 +1,10 @@
-# avif_native
+# avif_native_fork
 
 Pure Dart AVIF encoding and decoding through FFI and Dart native-assets hooks. Consumers do not install libavif, codecs, CMake, or a compiler.
 
-For Flutter widgets and image providers, use [`flutter_avif_native`](https://github.com/Zhangw1998/flutter_avif_native).
+This is a fork of [`avif_native`](https://github.com/Zhangw1998/avif_native) with newer codec versions, Windows ARM64 support (decode only), and 16 KB page support on Android. The Dart API is the same; only the package name, import, and hook configuration key differ.
+
+For Flutter widgets and image providers, use the upstream [`flutter_avif_native`](https://github.com/Zhangw1998/flutter_avif_native).
 
 ## Build configuration
 
@@ -11,7 +13,7 @@ Configuration belongs in the application or workspace root `pubspec.yaml`:
 ```yaml
 hooks:
   user_defines:
-    avif_native:
+    avif_native_fork:
       features: full       # decode, encode, full, or auto
       decoder: dav1d       # aom or dav1d
       encoder: aom         # aom
@@ -31,14 +33,14 @@ For the smallest decode- or encode-only build, `features` is enough:
 ```yaml
 hooks:
   user_defines:
-    avif_native:
+    avif_native_fork:
       features: decode # defaults to dav1d
 ```
 
 ```yaml
 hooks:
   user_defines:
-    avif_native:
+    avif_native_fork:
       features: encode # defaults to aom
 ```
 
@@ -50,7 +52,7 @@ All variants export the same ABI. Check `avifNativeCapabilities`, or let unsuppo
 
 ```dart
 import 'dart:io';
-import 'package:avif_native/avif_native.dart';
+import 'package:avif_native_fork/avif_native_fork.dart';
 
 void main() {
   final image = decodeAvif(File('image.avif').readAsBytesSync());

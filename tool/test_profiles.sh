@@ -24,11 +24,11 @@ name: profile_${name//-/_}
 environment:
   sdk: ^3.10.0
 dependencies:
-  avif_native:
+  avif_native_fork:
     path: $root
 hooks:
   user_defines:
-    avif_native:
+    avif_native_fork:
       features: $features
 EOF
     [[ -z "$decoder" ]] || echo "      decoder: $decoder"
@@ -38,7 +38,7 @@ EOF
   cat > "$app/bin/main.dart" <<EOF
 import 'dart:io';
 import 'dart:typed_data';
-import 'package:avif_native/avif_native.dart';
+import 'package:avif_native_fork/avif_native_fork.dart';
 
 void main() {
   if (avifNativeCapabilities.canDecode != $can_decode ||

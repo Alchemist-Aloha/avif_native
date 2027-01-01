@@ -1,3 +1,11 @@
+## 0.3.1
+
+- Publish as `avif_native_fork`. Import
+  `package:avif_native_fork/avif_native_fork.dart` and rename the
+  `hooks.user_defines` key from `avif_native` to `avif_native_fork`.
+- Update dav1d to 1.6.0, which fixes out-of-bounds accesses and rejects more
+  malformed streams.
+
 ## 0.3.0
 
 - Add Windows ARM64 (decode-dav1d profile).

@@ -10,8 +10,8 @@
     "commit": "b141d9c45db236335351c8a4b2a14b3ade27c937"
   },
   "dav1d": {
-    "version": "1.5.5",
+    "version": "1.6.0",
     "repository": "https://code.videolan.org/videolan/dav1d.git",
-    "commit": "6c7bee685677fd997a431302be4fea8ea4017606"
+    "commit": "fea5342874fecce9020b0580073962b1e4999b15"
   }
 }
